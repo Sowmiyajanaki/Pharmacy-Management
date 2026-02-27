@@ -1,0 +1,49 @@
+# Compiled output directory (Maven)
+target/
+
+# IDE and editor specific files
+.idea/
+.vscode/
+*.iml
+.classpath
+.project
+.settings/
+
+# IntelliJ IDEA specific files
+out/
+
+# Eclipse specific files
+.metadata
+.plugins
+org.eclipse.core.resources
+.log
+
+# NetBeans specific files
+nbproject/
+
+# Executable JAR files
+*.jar
+*.war
+
+# Log files
+*.log
+
+# Temporary files
+*.tmp
+
+# Maven wrapper
+.mvn/wrapper/maven-wrapper.jar
+.mvn/wrapper/maven-wrapper.properties
+
+# Spring Boot DevTools restart
+spring-boot-devtools.properties
+
+# MySQL related - if you have local database files (not recommended for tracking)
+# *.ibd
+# *.frm
+# *.opt
+# *.myd
+# *.myi
+
+# Environment variables - be very careful not to commit sensitive data!
+.env

@@ -1,0 +1,27 @@
+# Dependencies
+node_modules
+
+# Production build
+build
+
+# Development files
+.cache
+.eslintcache
+.parcel-cache
+
+# IDE and editor specific
+.idea
+.vscode
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# Package lock file (usually committed)
+# package-lock.json
+yarn-error.log
+yarn.lock
+
+# System files
+.DS_Store
+Thumbs.db
